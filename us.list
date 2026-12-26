@@ -1,0 +1,11 @@
+# 美国服务器
+DOMAIN-SUFFIX,echoflix.de
+DOMAIN-SUFFIX,pdtvs.com
+DOMAIN-SUFFIX,nanflix.net
+DOMAIN-SUFFIX,poloco.org
+DOMAIN-SUFFIX,shufu.club
+DOMAIN-SUFFIX,chilledmelon.com
+# Cloudflare 后面源站未知，暂归美国
+DOMAIN-SUFFIX,ntrrr.top
+DOMAIN-SUFFIX,pornemby.org
+DOMAIN-SUFFIX,xmsl.org
